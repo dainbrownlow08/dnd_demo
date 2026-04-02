@@ -106,5 +106,11 @@ export function useSpotifyPlayer(getAccessToken: () => Promise<string>, isAuthen
     }
   }, []);
 
-  return { deviceId, playerState, isReady, error, togglePlay };
+  const resume = useCallback(async () => {
+    if (playerRef.current) {
+      await playerRef.current.resume();
+    }
+  }, []);
+
+  return { deviceId, playerState, isReady, error, togglePlay, resume };
 }

@@ -63,10 +63,8 @@ export default function SoundButton({
         isDragOver ? 'scale-105 brightness-125' : ''
       }`}
       style={{
-        boxShadow: isPlaying
-          ? `0 0 12px rgba(${rgb}, 0.5), 0 0 24px rgba(${rgb}, 0.3)`
-          : undefined,
-        outline: isPlaying ? `2px solid ${song.color}` : '1px solid rgba(255,255,255,0.1)',
+        boxShadow: `0 0 12px rgba(${rgb}, 0.5), 0 0 24px rgba(${rgb}, 0.3)`,
+        outline: `2px solid ${song.color}`,
         outlineOffset: '-1px',
       }}
     >
